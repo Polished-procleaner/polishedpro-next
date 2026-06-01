@@ -87,6 +87,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main className="main-content">{children}</main>
         <NewFooter />
+        <script src="//code.tidio.co/lmbbouccegswm8z2h4ck7tpfgjbusqm7.js" async></script>
       </body>
     </html>
   );
