@@ -27,6 +27,7 @@ export default function ServicesPage() {
                         <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
                             <ServiceCard
                                 icon={<FaHome />}
+                                id="standard-cleaning"
                                 title="Standard Cleaning"
                                 desc="Regular maintenance cleaning to keep your home fresh and spotless. Perfect for busy households needing consistent, reliable service."
                                 features={[
@@ -81,6 +82,7 @@ export default function ServicesPage() {
                         <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
                             <ServiceCard
                                 icon={<FaBriefcase />}
+                                id="office-cleaning"
                                 title="Office Cleaning"
                                 desc="Professional office cleaning services that create a productive work environment. Flexible scheduling to minimize disruption."
                                 features={[
@@ -92,6 +94,7 @@ export default function ServicesPage() {
                             />
                             <ServiceCard
                                 icon={<FaWarehouse />}
+                                id="warehouse-cleaning"
                                 title="Warehouse Cleaning"
                                 desc="Industrial-strength cleaning for large spaces. We handle high-traffic areas and maintain safety standards."
                                 features={[
@@ -103,6 +106,7 @@ export default function ServicesPage() {
                             />
                             <ServiceCard
                                 icon={<FaStore />}
+                                id="retail-spaces"
                                 title="Retail Spaces"
                                 desc="Keep your storefront spotless and inviting. We work around your hours to ensure your retail space always makes a great first impression."
                                 features={[
@@ -114,6 +118,7 @@ export default function ServicesPage() {
                             />
                             <ServiceCard
                                 icon={<FaHospital />}
+                                id="medical-facilities"
                                 title="Medical Facilities"
                                 desc="Thorough, compliant cleaning for medical and dental offices. We adhere to strict health standards to keep your facility safe and sterile."
                                 features={[
@@ -125,6 +130,7 @@ export default function ServicesPage() {
                             />
                             <ServiceCard
                                 icon={<FaHardHat />}
+                                id="post-construction-cleaning"
                                 title="Post-Construction Cleaning"
                                 desc="Complete cleanup after renovations or construction projects. We handle all dust, debris, and detail work so your space is move-in ready."
                                 features={[

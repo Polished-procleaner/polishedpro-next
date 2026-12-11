@@ -1,27 +1,12 @@
-// Constants
+import LandingPage from "@/components/landing/LandingPage";
 
-// Components
-import Blog from "@/components/Blog";
-import Card from "@/components/Card";
-import TestimonialsSection from "@/components/design/TestimonialsSection";
-import HomeSections from "@/components/design/HomeSections";
+// New landing page. The previous home page is preserved at /old-home
+// (src/app/old-home/page.jsx) until the new design is approved.
 
-//export const dynamic = "force-static";
+export const viewport = {
+  themeColor: "#05c76b",
+};
 
 export default function HomePage() {
-  return (
-    <main className="overflow-hidden">
-      <HomeSections />
-      {/* Testimonials Section */}
-      <TestimonialsSection />
-      {/* Card */}
-      <Card
-        buttonText={"Start Your Transformation"}
-        //ButtonIcon={FaHeart}
-        buttonLink={"/contact"}
-      />
-      {/* Blog */}
-      <Blog />
-    </main>
-  );
+  return <LandingPage />;
 }
