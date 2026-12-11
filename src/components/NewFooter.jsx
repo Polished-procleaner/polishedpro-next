@@ -127,7 +127,13 @@ export default function NewFooter() {
                 <ul role="list" className="mt-6 space-y-4">
                   {navigation.legal.map((item) => (
                     <li key={item.name}>
-                      <a href={item.href} className="text-sm leading-6 text-gray-600 hover:text-gray-900">{item.name}</a>
+                      <a
+                        href={item.href}
+                        {...(item.href.endsWith(".pdf") && { target: "_blank", rel: "noopener noreferrer" })}
+                        className="text-sm leading-6 text-gray-600 hover:text-gray-900"
+                      >
+                        {item.name}
+                      </a>
                     </li>
                   ))}
                 </ul>

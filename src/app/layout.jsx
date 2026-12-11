@@ -2,9 +2,10 @@
 
 import "./globals.css";
 import { Inter, Space_Grotesk } from "next/font/google";
-import NewFooter from "@/components/NewFooter";
+import SiteFooter from "@/components/landing/SiteFooter";
 import Script from "next/script";
-import Header from "@/components/design/Header";
+import SiteHeader from "@/components/landing/SiteHeader";
+import SiteChrome from "@/components/layout/SiteChrome";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -84,9 +85,9 @@ export default function RootLayout({ children }) {
           />
         </noscript>
 
-        <Header />
-        <main className="main-content">{children}</main>
-        <NewFooter />
+        <SiteChrome header={<SiteHeader />} footer={<SiteFooter />}>
+          {children}
+        </SiteChrome>
         <script src="//code.tidio.co/lmbbouccegswm8z2h4ck7tpfgjbusqm7.js" async></script>
       </body>
     </html>

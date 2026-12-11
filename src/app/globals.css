@@ -352,6 +352,76 @@ body {
   @apply grow pt-20;  
 }
 
+/* ------------------------------------------------------------------
+   New landing page (src/components/landing) design tokens.
+   Everything is namespaced with "lp-" so existing pages are unaffected.
+   ------------------------------------------------------------------ */
+@theme {
+  --color-lp-ink: #203243;
+  --color-lp-muted: #748292;
+  --color-lp-green: #04c86b;
+  --color-lp-green-dark: #009b51;
+  --color-lp-blue: #087fb9;
+  --color-lp-pale: #f0f8fc;
+  --color-lp-mint: #e4f7ee;
+  --color-lp-line: #dce6ec;
+
+  /* Breakpoints matching the reference design (360/600/900/1200/1600px). */
+  --breakpoint-lp-xs: 22.5rem;
+  --breakpoint-lp-sm: 37.5rem;
+  --breakpoint-lp-md: 56.25rem;
+  --breakpoint-lp-lg: 75rem;
+  --breakpoint-lp-xl: 100rem;
+}
+
+@theme inline {
+  /* Font variables are set by next/font on the landing root element. */
+  --font-lp-sans: var(--font-lp-dm-sans), Arial, sans-serif;
+  --font-lp-display: var(--font-lp-manrope), Arial, sans-serif;
+}
+
+html:has([data-landing-page]) {
+  scroll-behavior: smooth;
+  /* Clears the sticky landing header (83px, 102px from 600px wide). */
+  scroll-padding-top: 83px;
+}
+
+@media (min-width: 37.5rem) {
+  html:has([data-landing-page]) {
+    scroll-padding-top: 102px;
+  }
+}
+
+[data-landing-page] :focus-visible {
+  outline: 3px solid #148dc8;
+  outline-offset: 5px;
+}
+
+[data-landing-page] :is(input, select):focus-visible {
+  outline-offset: 1px;
+}
+
+/* Landing page: hide the browser's scrollbar. The page still scrolls normally
+   (wheel, touchpad, keyboard, touch); only the bar itself is hidden. */
+html:has([data-landing-page]) {
+  scrollbar-width: none; /* Firefox, Chrome 121+, Edge */
+}
+html:has([data-landing-page])::-webkit-scrollbar {
+  display: none; /* Safari and older Chrome */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:has([data-landing-page]) {
+    scroll-behavior: auto;
+  }
+  [data-landing-page] *,
+  [data-landing-page] *::before,
+  [data-landing-page] *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

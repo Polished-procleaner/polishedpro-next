@@ -1,9 +1,10 @@
 import { FaCheckCircle } from "react-icons/fa";
 
-export default function ServiceCard({ icon, title, desc, features }) {
+export default function ServiceCard({ id, icon, title, desc, features }) {
     return (
         <div
-            className="relative overflow-hidden rounded-2xl border border-gray-200 bg-white
+            id={id}
+            className="scroll-mt-32 relative overflow-hidden rounded-2xl border border-gray-200 bg-white
                         p-10 shadow-md transition-all duration-300 hover:-translate-y-2 hover:shadow-xl group">
             <span className="absolute left-0 top-0 h-1 w-full scale-x-0 origin-center bg-gradient-to-r from-sky-500 to-green-500
                             transition-transform duration-300 group-hover:scale-x-100 "/>
